@@ -14,6 +14,24 @@ Database.setType(<type>, <config>);
 
 Example for **MySQL**:
 ```javascript
+Database.setType(Database.MySQL);
+```
+
+Or with configurations file:
+```javascript
+/* With import */
+import MyConfig from './config.json' with { type: 'json' };
+Database.setConfig(MyConfig );
+
+/* With file */
+Database.setConfig('./config.json');
+
+/* Set type without config, because it's already imported */
+Database.setType(Database.MySQL);
+```
+
+Or detailled:
+```javascript
 Database.setType(Database.MySQL, {
     Hostname:   'localhost',
     Port:       3306,
